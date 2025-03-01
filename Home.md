@@ -1,4 +1,4 @@
-Welcome to the code-chaos wiki!
+Welcome to the wiki!
 # HTML & CSS Wiki for Beginners
 
 Welcome to the HTML & CSS wiki! This is a comprehensive guide for beginners, containing the most commonly used HTML tags and CSS properties. Whether you're just starting or looking for quick reference, this guide has got you covered.
